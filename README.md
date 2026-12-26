@@ -14,5 +14,6 @@
 
 | 日期 | 栏目 | 标题 | 笔记目录 | 官网原文 |
 |---|---|---|---|---|
+| 2026-12-27 | 方法与理论 | HBO 剧版《哈利·波特》开播：追新剧，练地道英音 | [Markdown 笔记](./guides/2026-12-27-harry-potter-2026-hbo-british-english-shadowing/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/harry-potter-2026-hbo-british-english-shadowing) |
 | 2026-12-27 | 方法与理论 | 学英语的十大美剧：CEFR 分级与实测语速 | [Markdown 笔记](./guides/2026-12-27-top-10-american-tv-shows-for-english-shadowing/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing) |
 | 2026-12-26 | 方法与理论 | 把一部英文电影连听带说 100 遍：100LS 与二语习得实证 | [Markdown 笔记](./guides/2026-12-26-100ls-method-listen-and-speak-100-times/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times) |
