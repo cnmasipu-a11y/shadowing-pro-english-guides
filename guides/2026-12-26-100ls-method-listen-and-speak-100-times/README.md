@@ -1,11 +1,9 @@
 # 把一部英文电影连听带说 100 遍：100LS 与二语习得实证
 
-> **首发原文**：[Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)（方法与理论 · `2026-12-26`）
+> 原文首发于 [Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times) · 发布日期：2026-12-26 · 更新日期：2026-12-27
 
-![伦敦诺丁山书店实体门面与橱窗](./hero.webp)
+![伦敦诺丁山书店实体门面与橱窗](images/hero.webp)
 *伦敦诺丁山书店*
-
-## 核心摘要
 
 100LS 指把一部英文电影或单集情景剧听 100 遍、大声跟说 100 遍。全流程按五步推进：无字幕盲看、中文字幕补漏、英文字幕手抄难句、单句循环开口跟读，最后关字幕完成 97 遍。原作者张同完把 100 天定为练完第一部片的周期锚点。
 
@@ -15,9 +13,9 @@
 
 他把重刷电影收束为四条纪律：在生活情境里消化语言，不死背语法表；把耳朵和嘴巴当运动器官磨合，减少逐词心译；盯住一部片或一集剧走完 100 遍；先听懂，再把开口速度推起来。
 
-书里最贴近职场人的例子是一位制造厂女总经理：她靠通勤和午休，花一年把《摩登家庭》第一季 24 集跑完 100LS，随后面对海外买家顺畅洽谈并拿下新订单。原书没把「100 天」写成流利包票，只当作单部片的收口期限——拖过半年节奏就容易散。
+书里最贴近职场人的例子是一位制造厂女总经理：她靠通勤和午休，花一年把《摩登家庭》S1（24集）跑完 100LS，随后面对海外买家顺畅洽谈并拿下新订单。原书没把「100 天」写成流利包票，只当作单部片的收口期限——拖过半年节奏就容易散。
 
-![《摩登家庭》与《老友记》剧照及 100LS 选片原则](./100ls-pick-stills.webp)
+![《摩登家庭》与《老友记》剧照及 100LS 选片原则](images/100ls-pick-stills.webp)
 *100LS 选片原则*
 
 ## 为什么只听不张嘴容易卡壳：迁移适当加工与语音回路
@@ -28,14 +26,12 @@ Patsy Lightbown 与 Nina Spada 在《How Languages are Learned》（2006 年第 
 
 日本学者门田修平（Shuhei Kadota, 2019）在 Routledge 专著中用工作记忆「语音回路」解释影子跟读：延迟零点几秒出声复述，把易溜走的默念拉成显性发音，让连读、重音和短语组块在工作记忆停留更久，从而固化语音表征。
 
-![门田修平 2019 年 Routledge 影子跟读学术专著原页](./kadota-2019-tf.webp)
+![门田修平 2019 年 Routledge 影子跟读学术专著原页](images/kadota-2019-tf.webp)
 *门田修平影子跟读专著 · Routledge (2019)*
 
 ## 100LS 五步观影法：每一步只负责一件事
 
 许多人一上来就开双语字幕从头念到尾，练成了「看屏朗读」。五步顺序不能打乱：前两步懂剧情，第三步锁盲区，第四步磨口腔肌肉，第五步撤文字拐杖，让耳朵接管信息流。
-
-**实操方案**
 
 1. 第一遍：关全部字幕通看一遍，允许大量听不懂，靠画面与语气跟完剧情，不中途查词。
 2. 第二遍：开中文字幕补齐漏掉的剧情转折与笑点，摸清语境。
@@ -43,7 +39,7 @@ Patsy Lightbown 与 Nina Spada 在《How Languages are Learned》（2006 年第 
 4. 第四步（核心发声）：单句循环难句，按意群切分大声跟读（如 "I am just a girl / standing in front of a boy / asking him to love her."），练到气息与连读同速。
 5. 第五步（剩余 97 遍）：关全部字幕，看片或通勤听音频同步出声跟说；仅遇卡壳词短暂看一眼英文字幕，确认后立刻隐藏。
 
-![100LS 五阶段练习流程图](./five-stages.webp)
+![100LS 五阶段练习流程图](images/five-stages.webp)
 *100LS 五步流程*
 
 ## 实证研究边界：谁在前四周见效最快
@@ -54,7 +50,7 @@ Yo Hamada（2016，《Language Teaching Research》）追踪 43 名日本大学�
 
 Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实证指出，决定母语听众能否听懂的，是停顿、重音与语调组成的「语言旋律」。同时，脱离理解的机械背诵会走入死胡同；成年学习者练完一部电影后，仍需转向真实对话与多样主题。
 
-![Hamada 2016 课堂实证与 Derwing & Munro 语音旋律结论图](./hamada-2016-evidence.webp)
+![Hamada 2016 课堂实证与 Derwing & Munro 语音旋律结论图](images/hamada-2016-evidence.webp)
 *影子跟读实证边界*
 
 ## 上班族每天 20 分钟：选片标准与防弃坑节奏
@@ -68,7 +64,7 @@ Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实
 - 每周末站起身放声演读 30 秒。弯腰低头默念打不开口腔，挺直放开音量更易贴近原声节奏。
 - 第一部片脱稿顺畅后，切入 18 分钟以内的 TED 演讲或英文新闻，把表达从闲聊拉进职场议题。
 
-![上班族每日 20 分钟 100LS 训练切分图](./daily-20min-plan.webp)
+![上班族每日 20 分钟 100LS 训练切分图](images/daily-20min-plan.webp)
 *每日 20 分钟节奏*
 
 ## 四个常见失误，以及站内如何配合使用
@@ -82,35 +78,32 @@ Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实
 - 第五步舍不得关英文字幕，听力悄悄退化成扫读。
 - 三天打鱼两天晒网，一部片拖大半年断档。
 
-![Shadowing.pro 站内跟读工作台界面](./practice-screen.webp)
+![Shadowing.pro 站内跟读工作台界面](images/practice-screen.webp)
 *站内逐句跟读台*
 
 ## 常见问题
 
-### 第一部电影必须凑满 100 遍才有效吗？
+**第一部电影必须凑满 100 遍才有效吗？**
 
 不必死守 100。核心是走通五步顺序：先懂意思、手抄盲区、出声跟上语速，再无字幕自动化。不少成年人在 50–70 遍已能脱稿流畅复述，即可切下一部。
 
-### 100LS 和影子跟读是什么关系？
+**100LS 和影子跟读是什么关系？**
 
 影子跟读是核心动作——听完延迟零点几秒出声复述。100LS 把它打包进「五步观影 + 笔记本查漏 + 高重复周期」的完整流程，省去每天挑材料的负担。
 
-### 什么基础最适合从 100LS 起步？
+**什么基础最适合从 100LS 起步？**
 
 结合 Hamada（2016）实证，能看懂基础英文字幕但一听原速就跟不上连读的 A2–B1 学习者，前四周最易感受到词边界变清晰。
 
-## 参考来源
+## 原始出处
 
-1. [张同完《我在100天内自学英文翻转人生》（2019）](https://book.douban.com/subject/34913119/)
-2. [Hamada (2016) · Language Teaching Research](https://doi.org/10.1177/1362168815597504)
-3. [Kadota (2019) · Shadowing in SLA (Routledge)](https://doi.org/10.4324/9781351049108)
-4. [Lightbown & Spada · How Languages are Learned (OUP)](https://global.oup.com/academic/product/how-languages-are-learned-5th-edition-9780194406291)
+- [张同完《我在100天内自学英文翻转人生》（2019）](https://book.douban.com/subject/34913119/)
+- [Hamada (2016) · Language Teaching Research](https://doi.org/10.1177/1362168815597504)
+- [Kadota (2019) · Shadowing in SLA (Routledge)](https://doi.org/10.4324/9781351049108)
+- [Lightbown & Spada · How Languages are Learned (OUP)](https://global.oup.com/academic/product/how-languages-are-learned-5th-edition-9780194406291)
 
-## 站内跟读延伸
+## 站内直达跟读
 
 - [学英语的十大美剧：CEFR 分级与实测语速](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing)
 - [经典电影逐句跟读片单](https://shadowing.pro/playlists/official-classic-movies-8)
 - [CEFR 英语等级在线自测](https://shadowing.pro/cefr/assessment)
-
----
-完整版请访问：[Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)
