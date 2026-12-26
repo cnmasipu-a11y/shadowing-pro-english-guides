@@ -1,19 +1,18 @@
 # HBO 剧版《哈利·波特》开播：追新剧，练地道英音
 
-> **首发原文**：[Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/harry-potter-2026-hbo-british-english-shadowing)（方法与理论 · `2026-12-27`）
+> 原文与完整双语逐句跟读体验见 [Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/harry-potter-2026-hbo-british-english-shadowing)
 
 [![HBO 2026 剧版《哈利·波特》S1 播放封面](./player-cover.webp)](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)
-*[立即播放 →](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)*
 
-## 核心摘要
+[▶ 立即播放 →](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)
 
-2026 年 12 月 25 日，HBO 剧版《哈利·波特》首播连放两集。很多人以为奇幻大剧生词多、不好听懂，其实前两集节奏意外舒缓——平均每句只有五六个词，停顿清楚，满篇都是地道又体面的日常英式对白。现在站内已上线 S1E01 与 S1E02 双语逐句跟读，点开封面即可直接追剧开练。
+2026 年 12 月 25 日，HBO 剧版《哈利·波特》首播连放两集。很多人以为奇幻大剧生词多、不好听懂，其实前两集节奏意外舒缓——平均每句只有五六个词，停顿清楚，满篇都是地道又体面的日常英式对白。
 
 ## 圣诞开播，全英伦班底把第一册拍成了 8 集
 
 新版剧集于 2026 年 12 月 25 日开播，S1 共 8 集、单集约 60 分钟，由马克·梅罗德执导，多米尼克·麦克拉夫林、阿拉贝拉·斯坦顿、阿拉斯泰尔·斯托特分饰哈利、赫敏与罗恩，约翰·利思戈与珍妮特·麦克蒂尔出任教授席。
 
-相比两个半小时的院线电影，8 集剧版把《魔法石》拍得从容细致，补回大量当年删减的居家寒暄、登门拜访与火车车厢对白。站内现已同步上线 S1E01 与 S1E02 中英双语逐句跟读，边追新剧就能把地道英音练进嘴里。
+相比两个半小时的院线电影，8 集剧版把《魔法石》拍得从容细致，补回大量当年删减的居家寒暄、登门拜访与火车车厢对白，边追新剧就能把地道英音练进嘴里。
 
 ![HBO 2026 剧版《哈利·波特与魔法石》首播海报与演职员页面](./hbo-poster-douban.webp)
 *首播海报与演职员*
@@ -66,8 +65,6 @@ S1E01 保留了大量当年电影版删掉的居家和家访片段，几乎每�
 
 追 60 分钟新剧练口语，千万别想着一口气啃完全集。把追剧拆成轻松的小切片，每天花 15 分钟在 Shadowing.pro 跟读一段，既不破坏追剧乐趣，又能实实在在把台词练进嘴里：
 
-**实操方案**
-
 1. 挑一段你最喜欢的 3 分钟名场面（比如赫敏家访、站台问路或特快初遇），不用从头啃到尾。
 2. 遇到魔法专有名词直接靠画面看懂，不查字典、不抄笔记，把精力留给日常好用的整句。
 3. 切英文字幕精听一遍，留意角色怎么停顿、重音落在哪个词上。
@@ -91,21 +88,15 @@ S1E01 保留了大量当年电影版删掉的居家和家访片段，几乎每�
 
 不需要刻意模仿海格的乡土口音。开口跟读跟着麦格教授、赫敏与哈利的现代英音练就好，把海格的台词当作真实口音听力训练即可。
 
-## 参考来源
+---
+
+[![HBO 2026 剧版《哈利·波特》S1 播放封面](./player-cover.webp)](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)
+
+[▶ 立即播放 →](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)
+
+## 参考资料
 
 - [Webb & Rodgers (2009) · Language Learning (ERIC EJ839281)](https://eric.ed.gov/?id=EJ839281)
 - [Rodgers & Webb (2011) · TESOL Quarterly (ERIC EJ948638)](https://eric.ed.gov/?id=EJ948638)
 - [Lightbown & Spada · How Languages are Learned (OUP)](https://global.oup.com/academic/product/how-languages-are-learned-5th-edition-9780194406291)
 - [HBO Harry Potter (TV series) · Cast & Production](https://en.wikipedia.org/wiki/Harry_Potter_(TV_series))
-
-## 站内跟读直达
-
-- [《哈利·波特（2026）》S1E01](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)
-- [《哈利·波特（2026）》S1E02](https://shadowing.pro/videos/local-movie-harry-potter-s01e02)
-- [英语发音与跟读纠音流程](https://shadowing.pro/guide/pronunciation-workflow)
-- [学英语的十大美剧](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing)
-- [100LS 练习法拆解](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)
-- [CEFR 英语等级在线自测](https://shadowing.pro/cefr/assessment)
-
-[![HBO 2026 剧版《哈利·波特》S1 播放封面](./player-cover.webp)](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)
-*[立即播放 →](https://shadowing.pro/videos/local-movie-harry-potter-s01e01)*
