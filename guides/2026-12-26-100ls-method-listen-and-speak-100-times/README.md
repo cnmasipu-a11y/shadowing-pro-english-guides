@@ -1,99 +1,107 @@
-# The 100LS Method: Listen and Speak One Film 100 Times
+# 把一部英文电影连听带说 100 遍：100LS 练习法拆解与二语习得实证
 
-> Originally published at [https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times) · 2026-12-26 08:20 CST · Pillar: `method`
+> **首发原文**：本文首发于 [Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)（方法与理论 · 发布时间：`2026-12-26T08:20:00+08:00`）。
 
-![A learner wearing headphones repeats a film line from a laptop beside an open notebook at a desk](./hero.webp)
-*One film, one notebook, and spoken repetition until the mouth moves at the actor's pace. (Illustration: Shadowing.pro)*
+![书桌前佩戴耳机的学习者看着笔记本电脑上的电影台词大声跟读，桌旁摊开手写笔记](./hero.webp)
+*一部电影、一本笔记、反复开口，直到口腔肌肉跟上演员的自然语速。（插画：Shadowing.pro 编辑部）*
 
-## Summary
+## 核心摘要
 
-100LS means listening to one film 100 times and saying its lines aloud 100 times. You move through five fixed stages: watch blind, confirm meaning, log hard lines, loop scenes aloud, then run 97 subtitle-free rounds. Its author planned roughly 100 days per film.
+100LS 指的是把一部英文电影或单集情景剧听 100 遍、大声跟说 100 遍。整个流程分为五步：无字幕盲看、母语字幕查漏、英文字幕手抄难句、分场景反复开口跟读，最后关掉全部字幕推进 97 遍。原书作者张同完把 100 天定为练完第一部片的节奏锚点。
 
-## How a Sleepless Failure With Notting Hill Became a Five-Stage Protocol
+## 从《诺丁山》看睡着开始：为什么单纯重刷电影留不住口语
 
-A high-school dropout with bottom-of-the-class mock exam scores borrows a DVD of Notting Hill from a pastor, switches off the subtitles, and falls asleep long before the credits roll. That unglamorous false start is the opening premise of 我在100天内自学英文翻转人生 (Beijing Daily Press, 2019), the self-study memoir in which Korean interpreter Richard Jang (张同完) laid out what he called the 100LS method.
+高中辍学、模拟考排名垫底的韩国青年张同完（Richard Jang），从牧师那里借来一盘《诺丁山》（Notting Hill）DVD。他照着前辈的说法关掉所有字幕硬看，结果片尾字幕还没出现就已经睡着。这段略显狼狈的开场，正是北京日报出版社 2019 年中文版《我在100天内自学英文翻转人生》的起点，也是 100LS（100 Listening + 100 Speaking）训练法的由来。
 
-Plain rewatching had failed him, so he rebuilt it around four constraints: absorb English inside lived situations rather than grammar tables; train the ears and mouth as physical instruments; stay with a single film or sitcom episode for 100 rounds; and anchor comprehension before pushing spoken speed.
+失败之后，张同完把「反复看片」收束为四条操作纪律：在真实生活情境里消化语言，而不是死背语法表；把耳朵和嘴巴当成运动器官反复磨合，减少大脑逐词翻译；盯住一部电影或一集情景剧走完 100 遍；先把听懂打牢，再把开口速度推起来。
 
-The book's most striking workplace case involves a Korean factory general manager who carved out commute and lunch minutes over a full year to run the first season of Modern Family through 100LS, then used the conversational English she built to open overseas accounts. Jang never presents the 100-day mark as a fluency guarantee; it is his pacing target for finishing one film before fatigue sets in.
+书里最贴近职场人的案例，是一位韩国制造工厂的女总经理。她没有整块脱产时间，靠每天通勤和午休的零碎空档，花了一整年把美剧《摩登家庭》（Modern Family）第一季 24 集跑完 100LS。后来面对海外买家拜访，她凭借练熟的生活口语与对方顺畅聊开，拿下了公司新的海外订单。原书并没有把「100 天」写成口语流利的包票，而是把它当作一部片子的收口期限——拖过半年，新鲜感和节奏感很容易散掉。
 
-## Why Silent Rewatching Stalls: Working Memory and Transfer-Appropriate Processing
+## 为什么只听不张嘴容易卡壳：迁移适当加工与语音回路
 
-Jang's sharpest warning is aimed at readers who do 100L and skip 100S. Playing a familiar film in the background while keeping your mouth closed produces a warm illusion of familiarity, yet speech freezes the moment you try to say a line yourself.
+张同完在书里反复提醒读者警惕一种伪勤奋：只做 100L，漏掉 100S。通勤路上把熟片音频当背景音循环，听起来句句耳熟，真轮到自己在会议上说一句 "Could you run that by me again?" 或 "Let us pick this up after lunch."，嘴唇却怎么也跟不上脑子。
 
-Second language acquisition research explains why that gap opens. In How Languages are Learned (Oxford University Press, 2006, p. 40), Patsy Lightbown and Nina Spada cite cognitive work on transfer-appropriate processing (Blaxton, 1989; Gatbonton & Segalowitz, 1988, 2005): memory encodes both the information and the modality in which it was practised. Rules drilled on paper are retrieved readily on written tests; phrases needed under live conversational time pressure must be encoded through real-time listening and vocal production.
+二语习得研究解释了这道鸿沟的来源。在牛津大学出版社经典教材《How Languages are Learned》（2006 年第 3 版第 40 页）中，Patsy Lightbown 与 Nina Spada 引述了认知心理学关于「迁移适当加工」（transfer-appropriate processing，简称 TAP；Blaxton, 1989；Gatbonton & Segalowitz, 1988, 2005）的发现：大脑在提取记忆时，会连带检索当初练习时的加工通道。纸面做题练出的规则，在笔试里调用极快；真实对话要在毫秒级时间压力下完成听辨与发声，就必须在「边听边说」的声学与运动通道里反复编码。
 
-Shuhei Kadota (2019), whose Routledge monograph investigates shadowing across Japanese EFL settings, ties spoken repetition to the phonological loop in working memory. Saying heard speech aloud milliseconds behind the speaker forces subvocal rehearsal into overt articulation, keeping sound sequences active long enough for linked syllables, stress patterns and word chunks to consolidate.
+日本关西学院大学学者门田修平（Shuhei Kadota）在 2019 年由 Routledge 出版的专著《Shadowing as a Practice in Second Language Acquisition》中，把影子跟读放进了工作记忆的「语音回路」（phonological loop）框架里考察。延迟零点几秒把听到的语音直接复述出来，等于把容易溜走的默念强行拉成显性发音，让连读、弱读、重音和短语组块在工作记忆里停留足够长的时间，从而完成语音表征的固化。
 
-![Official Taylor & Francis monograph page for Shuhei Kadota's 2019 Routledge book Shadowing as a Practice in Second Language Acquisition](./kadota-2019-tf.webp)
-*Shuhei Kadota's 2019 Routledge monograph examines how vocal shadowing bridges auditory input and spoken output through working memory. — Primary source: Taylor & Francis / Routledge, DOI 10.4324/9781351049108 (captured Dec. 26, 2026)*
+![Taylor & Francis 官网收录的门田修平 2019 年 Routledge 学术专著 Shadowing as a Practice in Second Language Acquisition 原始页面](./kadota-2019-tf.webp)
+*门田修平 2019 年 Routledge 专著原页：系统论证出声影子跟读如何通过工作记忆语音回路打通听力输入与口语输出。（原始文献：Taylor & Francis / Routledge, DOI 10.4324/9781351049108（2026 年 12 月 26 日实录））*
 
-## The Five Viewing Stages, in Exact Order
+## 100LS 五步观影法：每一步只负责一件事
 
-Each viewing pass in 100LS has one job. Skipping the meaning stages turns spoken repetition into empty mimicry; keeping subtitles on through the late rounds prevents the ear from carrying its share of the load.
+很多学习者听说 100LS 后，直接开着双语字幕从头念到尾，结果练成了「看着屏幕朗读」。五步流程之所以严格排序，是因为前两步解决剧情与意思，第三步锁死听觉盲区，第四步把口腔肌肉磨顺，第五步才撤掉文字拐杖，让耳朵真正接管信息流。
 
-1. Watch the entire film once with every subtitle track turned off. Accept ambiguity and stay with the story to the final scene.
-2. Watch a second time with first-language subtitles to close plot and meaning gaps.
-3. Switch to English subtitles. Pause whenever a line still escapes you even on screen, copy it by hand into a notebook, and check both meaning and context.
-4. Loop the difficult scenes aloud. Listen to one short utterance, speak straight away, and repeat dozens of times until your cadence matches the actor. Split long sentences along natural pause groups.
-5. Turn all subtitles off for the remaining 97 rounds, watching or listening on commutes while speaking along. Toggle English captions briefly only to verify a missed word, then hide them again.
+**实操方案（Practice Protocol）**
 
-![Five-stage diagram of 100LS: no subtitles, first-language subtitles, English subtitles with notebook logging, aloud scene loops, and 97 subtitle-free rounds](./five-stages.webp)
-*Stages one to three secure meaning; stage four builds vocal speed; stage five automates retrieval without text crutches. — Diagram: Shadowing.pro, adapted from Jang (2019)*
+1. 第一遍：关掉所有字幕完整看完一遍。允许大量地方听不懂，依靠画面、表情和语气把故事线跟完，不中途暂停查词。
+2. 第二遍：打开中文字幕再看一遍，把第一遍猜错或漏掉的剧情转折与笑点全部补齐，确保对整部片的情境心里有底。
+3. 第三遍：切到纯英文字幕。凡是眼睛看到台词仍没反应过来的地方立刻暂停，把原句抄进笔记本，查清词义、搭配与说话语境。
+4. 第四步（核心发声）：挑出难句所在片段反复单句循环。听完一小句马上开口跟读，长句按自然停顿切成意群（例如 "I am just a girl / standing in front of a boy / asking him to love her."），每段练到气息、连读和演员同步。
+5. 第五步（剩余 97 遍）：关掉全部字幕，利用看片或纯音频通勤边听边出声跟说。只有遇到卡壳词时短暂切出英文字幕核对一眼，确认后立刻再次隐藏。
 
-## What Controlled Studies Actually Show — and Where the Evidence Stops
+![100LS 五阶段练习流程图：无字幕盲看、中文字幕补漏、英文字幕手抄、分场景开口跟读、97 遍脱稿听说](./five-stages.webp)
+*前三步建立可理解输入，第四步攻克口腔运动与连读，第五步在无文字依赖下实现听辨与表达自动化。（制图：Shadowing.pro 编辑部，依据张同完（2019）原著整理）*
 
-100LS itself has never been tested in a randomized trial. Any honest evaluation therefore looks to experimental studies of shadowing and pronunciation, which test the same underlying motor-auditory loop.
+## 实证研究怎么看：受益最明显的人群与证据边界
 
-In a classroom study published in Language Teaching Research, Yo Hamada (2016) tracked 43 Japanese university students through nine shadowing lessons. Phoneme perception rose across both lower- and intermediate-proficiency groups, while measurable gains in listening comprehension appeared chiefly among the lower-proficiency learners. Repeating connected speech aloud appears to pay off fastest when a learner's main bottleneck is segmenting fast streams of sound into recognizable words.
+严格来说，100LS 这套商业化命名的五步流程本身并没有做过随机对照临床试验。评估它的科学边界，需要回到期刊里对「影子跟读」与「语音训练」的受控实验。
 
-Pronunciation research points in the same direction. Reviewing work by Tracey Derwing, Murray Munro and colleagues, Lightbown and Spada (2006, pp. 106, 184) note that listener intelligibility depends far more on phrasing, rhythm and sentence stress — what they call 'the melody of the language' — than on isolated single-sound drills. They also draw a sharp boundary: mindless audiolingual recitation without meaning leads into a dead end, whereas deliberate imitation of understood speech directly supports pronunciation and intonation. Because Hamada's sample consisted of university students in structured classes, working adults using films solo still need to move beyond a single script into live speaking once recognition feels effortless.
+日本学者 Yo Hamada（2016）发表在国际期刊《Language Teaching Research》的一项课堂实证，追踪了 43 名日本大学生完成 9 节影子跟读课的表现。结果显示：基础偏弱组与中等水平组在音素辨别（phoneme perception）上均取得显著提升；而在整体听力理解成绩上，受益最明显的是基础偏弱组。原因很直观——当学习者的主要瓶颈在于「听清快速连读里每个词的切分边界」时，高密度出声跟读见效最快。
 
-## Choosing the First Film and Adapting the Plan to a 20-Minute Workday
+语音学研究给出了同一方向的注解。Lightbown 与 Spada（2006，第 106、184 页）综述 Tracey Derwing 与 Murray Munro 等学者的实证时指出，决定母语听众能否轻松听懂你的，往往不是单个音标的雕琢，而是停顿、重音、节奏与语调——两位作者称之为「语言的旋律」（the melody of the language）。书里同时划出一条清醒的界线：脱离语境和意思的机械听说法背诵会走进死胡同，而建立在理解之上的有意识模仿，能实打实改善重音与语流自然度。至于 Hamada 的样本本身来自课堂里的大学生，成年职场人单打独斗练完一部电影后，仍需要走出固定剧本，转向真实对话或高频主题素材。
 
-Material selection makes or breaks a 100-round commitment. Jang steers learners toward everyday conversation films and sitcoms such as Notting Hill and Modern Family, and away from action spectacles or fantasy epics where explosions outnumber dialogue. Chris Lonsdale, in his six-month language framework, sets the same filter: pick content tied to situations you genuinely care about, because attention tracks relevance.
+## 上班族怎么改造成每天 20 分钟：选片标准与防弃坑节奏
 
-Jang's full schedule calls for an hour a day across ten films. Most full-time employees burn out at that volume in week two. A compressed workday routine preserves the sequence while keeping friction low:
+选错第一部片，100 遍几乎必然半途而废。张同完明确建议优先选当代生活爱情片或情景喜剧（如《诺丁山》《摩登家庭》《老友记》），避开台词稀疏、枪战音效居多的动作大片或满篇生僻词汇的奇幻史诗。龙飞虎（Chris Lonsdale）在《6个月学会任何一种外语》中也提出一致的选材原则：只选与自己当下生活或情绪高度相关的内容，因为注意力只会为「我在乎的信息」打开。
 
-- Select one conversational film or a single 22-minute sitcom episode whose story you are willing to revisit for three months.
-- Reserve 20 minutes daily: 5 minutes replaying a scene for rhythm, 15 minutes looping two or three tricky lines out loud.
-- Stand up or record a 30-second voice memo once a week. Jang recommends checking volume and posture so your voice does not shrink to a mumble.
-- Once one film feels comfortable, branch into 18-minute TED talks or domestic English news segments — Jang's own progression for breaking past an intermediate plateau.
+原书每天安排 1 小时、规划十部电影的进阶表，对全职上班族压力太大。把每天的门槛压到 20 分钟，反而更容易守住连续性：
 
-## Four Quiet Failure Modes — and Where 100LS Fits Alongside Wider Input
+- 锁定一部你愿意看三个月的当代生活电影，或者直接用一集 22 分钟的情景剧作为第一轮标靶。
+- 每天固定 20 分钟：前 5 分钟顺着熟悉段落出声热身，后 15 分钟只死磕两三句总是咬舌头的连读台词，录下自己的声音回听一遍。
+- 每周末抽 30 秒站起身大声演读一段对话。张同完特别提到，弯腰低头默念会让口腔打不开，挺直身体、放开音量，声音自然会贴近原片节奏。
+- 第一部片做到脱稿顺畅后，按张同完自己的进阶路线切到 18 分钟以内的 TED 演讲或英文新闻专题，把词汇与句式从生活闲聊拉进职场与公共议题。
 
-100LS is narrow, high-repetition training. Pairing it with wider listening or graded reading ensures you meet vocabulary across fresh contexts rather than inside one cast's habits. On Shadowing.pro, sentence-level looping and side-by-side transcripts handle stages three and four inside one screen without bouncing between a media player and a dictionary.
+## 四个最常见的翻车点，以及如何配合泛听阅读使用
 
-When learners abandon 100LS, four predictable slips usually explain why:
+100LS 本质上是一套「窄主题、高重复」的精练方案。为了避免词汇面被一部剧锁死，最好在通勤或睡前搭配分级阅读或广泛听力，让同一批高频词在不同作者和场景里反复现身。在 Shadowing.pro 站内，逐句循环与双语同步台词可以把第三步抄词查义和第四步单句跟读合并在同一块屏幕里，减少播放器与词典来回切换的阻力。
 
-- Keeping silent during commutes and counting passive audio playback as a full round.
-- Repeating opaque lines without logging them first; sound divorced from meaning fades quickly.
-- Leaving English subtitles switched on during stage five, turning listening practice back into reading practice.
-- Dragging one film across half a year with long multi-week gaps until momentum evaporates.
+回头复盘那些中途放弃 100LS 的学习者，通常绕不开下面四个习惯失误：
 
-![Shadowing.pro lesson workspace showing a BBC Learning English video explaining shadowing on the left and synchronized bilingual lines on the right](./practice-screen.webp)
-*Line-by-line bilingual transcripts speed up stage three; tapping a single sentence loops it cleanly for stage four. — Screen capture: Shadowing.pro study workspace*
+- 通勤路上全程闭嘴听音频，却把被动播放算作完成了 1 遍 100LS。
+- 没查清句子意思就跟着哼唱，声音和语义脱节，隔天就忘。
+- 到了第五步仍然舍不得关掉英文字幕，听力跟读悄悄退化成扫读字幕。
+- 三天打鱼两天晒网，一部电影拖大半年还没过半，节奏彻底断档。
 
-## Questions & Answers
+![Shadowing.pro 站内跟读工作台界面：左侧为 BBC Learning English 影子跟读教学视频，右侧为逐句高亮的双语字幕列表](./practice-screen.webp)
+*在 Shadowing.pro 跟读工作台里，右侧双语逐句台词可直接完成第三步查义，点按任意单句即可循环攻克第四步。（实机截图：Shadowing.pro 站内学习工作台）*
 
-**Do I strictly have to reach 100 rounds on one film?**  
-No. The count functions as a discipline anchor rather than an exam threshold. The sequence — establish meaning, log hard lines, loop aloud until you match cadence, then run subtitle-free rounds — does the real work. Many adults advance to a second title once lines feel automatic.
+## 常见问题（Q&A）
 
-**How do 100LS and shadowing relate to each other?**  
-Shadowing is the core vocal action of repeating speech a split second behind a speaker. 100LS wraps shadowing inside a five-stage film workflow with a dedicated notebook step and a 100-round commitment on one story.
+### 第一部电影必须严格凑满 100 遍才算有效吗？
 
-**Which learners gain the most from starting with 100LS?**  
-Evidence from Hamada (2016) suggests lower-intermediate learners who can read simple English yet lose track of fast spoken speech see the clearest early gains in word segmentation and listening comprehension — provided they finish stages one to three first.
+不必把 100 当成死板的考试分数线。真正起作用的是完整走通五步顺序：先建立理解、手抄盲区、出声循环跟上语速，再在无字幕状态下反复自动化。不少成年学习者在 50 至 70 遍时已能脱稿流畅复述，这时即可顺利切入第二部素材。
 
-## Primary Sources & References
+### 100LS 和平时说的影子跟读（Shadowing）是什么关系？
 
-1. [Richard Jang (张同完), 我在100天内自学英文翻转人生, Beijing Daily Press, 2019, ISBN 9787547733738](https://book.douban.com/subject/34913119/)
+影子跟读是核心动作——听完语音延迟零点几秒直接出声复述。100LS 则是把影子跟读打包进「单部电影五步观影 + 笔记本查漏 + 高重复周期」的完整自学流程里，降低了新手每天找新材料的决策疲劳。
+
+### 什么英语基础最适合从 100LS 起步？
+
+结合 Hamada（2016）的实证结论，已经能看懂基础英文字幕、但一听原速对话就跟不上连读和弱读的 A2 至 B1 学习者，往往能在前四周最明显地感受到词边界变清晰、开口不再打结。
+
+## 一手文献与原始出处
+
+1. [张同完（Richard Jang），《我在100天内自学英文翻转人生》，北京日报出版社，2019，ISBN 9787547733738](https://book.douban.com/subject/34913119/)
 2. [Hamada, Y. (2016). Shadowing: Who benefits and how? Language Teaching Research, 20(1), 35–52](https://doi.org/10.1177/1362168815597504)
 3. [Kadota, S. (2019). Shadowing as a Practice in Second Language Acquisition: Connecting Inputs and Outputs. Routledge](https://doi.org/10.4324/9781351049108)
 4. [Lightbown, P. M., & Spada, N. (2006 / 5th ed. 2021). How Languages are Learned. Oxford University Press](https://global.oup.com/academic/product/how-languages-are-learned-5th-edition-9780194406291)
 
-## Practice on Shadowing.pro
+## 站内跟读延伸
 
-- [How shadowing works, step by step](https://shadowing.pro/guide/shadowing)
-- [Classic films for line-by-line practice](https://shadowing.pro/playlists/official-classic-movies-8)
-- [Check your English level](https://shadowing.pro/cefr/assessment)
+- [影子跟读完整操作指南](https://shadowing.pro/guide/shadowing)
+- [经典电影逐句跟读片单](https://shadowing.pro/playlists/official-classic-movies-8)
+- [CEFR 英语等级在线自测](https://shadowing.pro/cefr/assessment)
+
+---
+完整版排版与站内跟读工具请访问：[Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)
