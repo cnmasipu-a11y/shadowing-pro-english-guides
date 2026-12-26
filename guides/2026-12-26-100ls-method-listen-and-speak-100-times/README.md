@@ -104,6 +104,6 @@ Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实
 
 ## 站内直达跟读
 
-- [学英语的十大美剧：CEFR 分级与实测语速](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing)
+- [学英语的十大美剧](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing)
 - [经典电影逐句跟读片单](https://shadowing.pro/playlists/official-classic-movies-8)
 - [CEFR 英语等级在线自测](https://shadowing.pro/cefr/assessment)
