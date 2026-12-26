@@ -14,4 +14,5 @@
 
 | 日期 | 栏目 | 标题 | 笔记目录 | 官网原文 |
 |---|---|---|---|---|
+| 2026-12-27 | 方法与理论 | 学英语值得反复跟读的十大美剧：从 CEFR 分级到单集实测语速 | [Markdown 笔记](./guides/2026-12-27-top-10-american-tv-shows-for-english-shadowing/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing) |
 | 2026-12-26 | 方法与理论 | 把一部英文电影连听带说 100 遍：100LS 练习法拆解与二语习得实证 | [Markdown 笔记](./guides/2026-12-26-100ls-method-listen-and-speak-100-times/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times) |
