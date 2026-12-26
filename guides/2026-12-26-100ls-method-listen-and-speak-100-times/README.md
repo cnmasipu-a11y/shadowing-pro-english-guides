@@ -1,9 +1,9 @@
 # 把一部英文电影连听带说 100 遍：100LS 练习法拆解与二语习得实证
 
-> **首发原文**：本文首发于 [Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)（方法与理论 · 发布时间：`2026-12-26T08:20:00+08:00`）。
+> **首发原文**：[Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times)（方法与理论 · `2026-12-26`）
 
 ![伦敦诺丁山书店（The Notting Hill Bookshop）实体门面与橱窗](./hero.webp)
-*伦敦诺丁山书店门面：张同完的 100LS 练习，正是从把电影《诺丁山》反复连听带说 100 遍起步。（摄影：Bex Walton / Wikimedia Commons（CC BY 4.0））*
+*伦敦诺丁山书店实景*
 
 ## 核心摘要
 
@@ -26,7 +26,7 @@
 日本关西学院大学学者门田修平（Shuhei Kadota）在 2019 年由 Routledge 出版的专著《Shadowing as a Practice in Second Language Acquisition》中，把影子跟读放进了工作记忆的「语音回路」（phonological loop）框架里考察。延迟零点几秒把听到的语音直接复述出来，等于把容易溜走的默念强行拉成显性发音，让连读、弱读、重音和短语组块在工作记忆里停留足够长的时间，从而完成语音表征的固化。
 
 ![Taylor & Francis 官网收录的门田修平 2019 年 Routledge 学术专著 Shadowing as a Practice in Second Language Acquisition 原始页面](./kadota-2019-tf.webp)
-*门田修平 2019 年 Routledge 专著原页：系统论证出声影子跟读如何通过工作记忆语音回路打通听力输入与口语输出。（来源：Taylor & Francis / Routledge, DOI 10.4324/9781351049108）*
+*门田修平 2019 年 Routledge 专著原页：出声跟读如何借工作记忆打通听说。（来源：Taylor & Francis / Routledge, DOI 10.4324/9781351049108）*
 
 ## 100LS 五步观影法：每一步只负责一件事
 
@@ -41,7 +41,7 @@
 5. 第五步（剩余 97 遍）：关掉全部字幕，利用看片或纯音频通勤边听边出声跟说。只有遇到卡壳词时短暂切出英文字幕核对一眼，确认后立刻再次隐藏。
 
 ![100LS 五阶段练习流程图：无字幕盲看、中文字幕补漏、英文字幕手抄、分场景开口跟读、97 遍脱稿听说](./five-stages.webp)
-*前三步建立可理解输入，第四步攻克口腔运动与连读，第五步在无文字依赖下实现听辨与表达自动化。（来源：张同完《我在100天内自学英文翻转人生》（2019））*
+*100LS 五步流程：先懂意思，再出声跟读，最后脱稿自动化。*
 
 ## 实证研究怎么看：受益最明显的人群与证据边界
 
@@ -74,7 +74,7 @@
 - 三天打鱼两天晒网，一部电影拖大半年还没过半，节奏彻底断档。
 
 ![Shadowing.pro 站内跟读工作台界面：左侧为 BBC Learning English 影子跟读教学视频，右侧为逐句高亮的双语字幕列表](./practice-screen.webp)
-*在 Shadowing.pro 跟读工作台里，右侧双语逐句台词可直接完成第三步查义，点按任意单句即可循环攻克第四步。*
+*双语逐句台词查义，点按单句循环跟读。*
 
 ## 常见问题
 
@@ -90,12 +90,12 @@
 
 结合 Hamada（2016）的实证结论，已经能看懂基础英文字幕、但一听原速对话就跟不上连读和弱读的 A2 至 B1 学习者，往往能在前四周最明显地感受到词边界变清晰、开口不再打结。
 
-## 一手文献与原始出处
+## 参考来源
 
-1. [张同完（Richard Jang），《我在100天内自学英文翻转人生》，北京日报出版社，2019，ISBN 9787547733738](https://book.douban.com/subject/34913119/)
-2. [Hamada, Y. (2016). Shadowing: Who benefits and how? Language Teaching Research, 20(1), 35–52](https://doi.org/10.1177/1362168815597504)
-3. [Kadota, S. (2019). Shadowing as a Practice in Second Language Acquisition: Connecting Inputs and Outputs. Routledge](https://doi.org/10.4324/9781351049108)
-4. [Lightbown, P. M., & Spada, N. (2006 / 5th ed. 2021). How Languages are Learned. Oxford University Press](https://global.oup.com/academic/product/how-languages-are-learned-5th-edition-9780194406291)
+1. [张同完《我在100天内自学英文翻转人生》（2019）](https://book.douban.com/subject/34913119/)
+2. [Hamada (2016) · Language Teaching Research](https://doi.org/10.1177/1362168815597504)
+3. [Kadota (2019) · Shadowing in SLA (Routledge)](https://doi.org/10.4324/9781351049108)
+4. [Lightbown & Spada · How Languages are Learned (OUP)](https://global.oup.com/academic/product/how-languages-are-learned-5th-edition-9780194406291)
 
 ## 站内跟读延伸
 
