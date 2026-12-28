@@ -3,7 +3,6 @@
 > 原文首发于 [Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/top-10-american-tv-shows-for-english-shadowing) · 发布日期：2026-12-27 · 更新日期：2026-12-27
 
 ![《老友记》中央公园咖啡馆实景布景](images/hero.webp)
-*《老友记》咖啡馆*
 
 看美剧练口语常卡在语速、题材和方法错配。基于 Webb 与 Rodgers 的电视语料实证，我们实测了 Shadowing.pro 站内十部美剧的字幕词速，按 A2 到 C1 排成三层跟读金字塔：先用日常情景剧磨顺连读，再进阶家庭与职场对白，最后衔接商战与新闻极速复述。
 
@@ -16,14 +15,12 @@ Stuart Webb 与 Michael P. H. Rodgers（2009，《Language Learning》）分析�
 Rodgers 与 Webb（2011，《TESOL Quarterly》）继续追踪 288 集美剧（133 万词、203 小时），验证了「窄看」（narrow viewing）：连续看完同一部剧一整季，4,000–14,000 频段词复现 10 次以上的比例明显升高，只出现一次的生词大幅减少。Paul Nation 的高频复现、罗肖尼整理的语境复遇标准，以及张同完在《我在100天内自学英文翻转人生》里的选片纪律，指向同一件事：盯住一部剧啃完一整季，词汇自然扎根。
 
 ![Rodgers 与 Webb 2011 年 TESOL Quarterly 论文档案页](images/eric-rodgers-webb-2011.webp)
-*美剧窄看词汇实证 · TESOL Quarterly (2011)*
 
 ## 十大美剧三层跟读金字塔
 
 选错梯队最容易弃坑——A2 硬啃商战长句满屏生词，B2 停在慢速短句又原地踏步。按 CEFR 等级、实测语速和沟通场景，十部美剧排成三层：底座（A2–B1）用三部日常情景剧打牢 3,000 高频词与缩读；中层（B1–B2）覆盖高密家庭、办公室语用、独白重音与纽约快语；塔尖（C1）对接商战谈判与新闻极速复述。
 
 ![学英语十大美剧三层跟读金字塔：A2-B1 底座、B1-B2 中层、C1 塔尖](images/top10-pyramid.webp)
-*十大美剧跟读金字塔*
 
 ## 实测语速：单集词数背后的「罐头笑声」错觉
 
@@ -34,7 +31,6 @@ Rodgers 与 Webb（2011，《TESOL Quarterly》）继续追踪 288 集美剧（1
 挑剧守住三条刻度：听懂七八成再下手（Krashen i+1）；跟读前先圈连读弱读（Schmidt 注意假说）；听懂后必须出声复述并录音回听（Swain 输出假说）。
 
 ![十部经典美剧 CEFR 分级与全集/瞬时语速分布条形图](images/top10-wpm-ladder.webp)
-*十部美剧实测语速*
 
 ## 第一梯队（A2–B1）：日常高频打底
 
@@ -45,7 +41,6 @@ Rodgers 与 Webb（2011，《TESOL Quarterly》）继续追踪 288 集美剧（1
 - 3. 《老爸老妈的浪漫史》HIMYM（S1 · 20集）：以父亲倒叙往事为主线，高频出现过去时与叙事衔接（如 "25 years ago, before I was dad, I had this whole other life."），专练把一件事讲顺的口头语序。
 
 ![第一梯队三部美剧剧照：《老友记》《小谢尔顿》《老爸老妈的浪漫史》](images/tier1-stills.webp)
-*第一梯队 · A2–B1*
 
 ## 第二梯队（B1–B2）：生活高密与职场升级
 
@@ -58,7 +53,6 @@ Rodgers 与 Webb（2011，《TESOL Quarterly》）继续追踪 288 集美剧（1
 - 8. 《破产姐妹》2 Broke Girls（S1 · 24集）：开口瞬时语速 228 词/分居全榜首位。不必硬背俚语梗，专攻快语速下的吞音与词边界切分（如 "Would you find it distracting if someone did that to you?"）。
 
 ![第二梯队五部美剧剧照：《摩登家庭》《办公室（美版）》《绝望主妇》《生活大爆炸》《破产姐妹》](images/tier2-stills.webp)
-*第二梯队 · B1–B2*
 
 ## 第三梯队（C1）：商务博弈与新闻极速
 
@@ -68,7 +62,6 @@ B2 之后转向高压交锋与复杂长句，既服务出海谈判，也衔接�
 - 10. 《新闻编辑室》The Newsroom（S1 · 9集）：全榜句长最长（8.0 词/句），连珠炮式新闻辩论叠加复杂从句（如 "What I said and I have always said..."）。切忌整集泛听，按尚雯婕「听写 + 拆主干 + 同速复述」原则，每次只啃 60–90 秒。
 
 ![第三梯队两部美剧剧照：《金装律师》《新闻编辑室》](images/tier3-stills.webp)
-*第三梯队 · C1*
 
 ## 每天 20 分钟：在站内跑通五步跟读
 
@@ -81,7 +74,6 @@ Robert DeKeyser 的技能习得理论说明，脱口而出靠的是每日分散�
 5. 每天固定 20 分钟：前 5 分钟复热旧段，后 15 分钟推新段，一季完再升档。
 
 ![Shadowing.pro 站内美式生活日常口语学单界面](images/sitcom-playlist-screen.webp)
-*站内美剧跟读学单*
 
 ## 常见问题
 
