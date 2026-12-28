@@ -3,7 +3,6 @@
 > 原文首发于 [Shadowing.pro 英语习得专栏](https://shadowing.pro/en/guides/100ls-method-listen-and-speak-100-times) · 发布日期：2026-12-26 · 更新日期：2026-12-27
 
 ![伦敦诺丁山书店实体门面与橱窗](images/hero.webp)
-*伦敦诺丁山书店*
 
 100LS 指把一部英文电影或单集情景剧听 100 遍、大声跟说 100 遍。全流程按五步推进：无字幕盲看、中文字幕补漏、英文字幕手抄难句、单句循环开口跟读，最后关字幕完成 97 遍。原作者张同完把 100 天定为练完第一部片的周期锚点。
 
@@ -16,7 +15,6 @@
 书里最贴近职场人的例子是一位制造厂女总经理：她靠通勤和午休，花一年把《摩登家庭》S1（24集）跑完 100LS，随后面对海外买家顺畅洽谈并拿下新订单。原书没把「100 天」写成流利包票，只当作单部片的收口期限——拖过半年节奏就容易散。
 
 ![《摩登家庭》与《老友记》剧照及 100LS 选片原则](images/100ls-pick-stills.webp)
-*100LS 选片原则*
 
 ## 为什么只听不张嘴容易卡壳：迁移适当加工与语音回路
 
@@ -27,7 +25,6 @@ Patsy Lightbown 与 Nina Spada 在《How Languages are Learned》（2006 年第 
 日本学者门田修平（Shuhei Kadota, 2019）在 Routledge 专著中用工作记忆「语音回路」解释影子跟读：延迟零点几秒出声复述，把易溜走的默念拉成显性发音，让连读、重音和短语组块在工作记忆停留更久，从而固化语音表征。
 
 ![门田修平 2019 年 Routledge 影子跟读学术专著原页](images/kadota-2019-tf.webp)
-*门田修平影子跟读专著 · Routledge (2019)*
 
 ## 100LS 五步观影法：每一步只负责一件事
 
@@ -40,7 +37,6 @@ Patsy Lightbown 与 Nina Spada 在《How Languages are Learned》（2006 年第 
 5. 第五步（剩余 97 遍）：关全部字幕，看片或通勤听音频同步出声跟说；仅遇卡壳词短暂看一眼英文字幕，确认后立刻隐藏。
 
 ![100LS 五阶段练习流程图](images/five-stages.webp)
-*100LS 五步流程*
 
 ## 实证研究边界：谁在前四周见效最快
 
@@ -51,7 +47,6 @@ Yo Hamada（2016，《Language Teaching Research》）追踪 43 名日本大学�
 Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实证指出，决定母语听众能否听懂的，是停顿、重音与语调组成的「语言旋律」。同时，脱离理解的机械背诵会走入死胡同；成年学习者练完一部电影后，仍需转向真实对话与多样主题。
 
 ![Hamada 2016 课堂实证与 Derwing & Munro 语音旋律结论图](images/hamada-2016-evidence.webp)
-*影子跟读实证边界*
 
 ## 上班族每天 20 分钟：选片标准与防弃坑节奏
 
@@ -65,7 +60,6 @@ Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实
 - 第一部片脱稿顺畅后，切入 18 分钟以内的 TED 演讲或英文新闻，把表达从闲聊拉进职场议题。
 
 ![上班族每日 20 分钟 100LS 训练切分图](images/daily-20min-plan.webp)
-*每日 20 分钟节奏*
 
 ## 四个常见失误，以及站内如何配合使用
 
@@ -79,7 +73,6 @@ Lightbown 与 Spada（2006，第 106、184 页）综述 Derwing 与 Munro 的实
 - 三天打鱼两天晒网，一部片拖大半年断档。
 
 ![Shadowing.pro 站内跟读工作台界面](images/practice-screen.webp)
-*站内逐句跟读台*
 
 ## 常见问题
 
