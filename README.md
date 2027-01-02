@@ -14,6 +14,7 @@
 
 | 日期 | 栏目 | 标题 | 笔记目录 | 官网原文 |
 |---|---|---|---|---|
+| 2027-01-02 | 职场与出海 | 阅读 510 听力仅 425：中国职场人为何看得懂邮件，却接不住跨国电话？ | [Markdown 笔记](./guides/2027-01-02-china-workplace-reading-510-listening-425-call-gap/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/china-workplace-reading-510-listening-425-call-gap) |
 | 2027-01-01 | 方法与理论 | 不靠磨耳朵也能练出同传语感？尚雯婕「十篇听写背诵法」与影子跟读实证 | [Markdown 笔记](./guides/2027-01-01-laure-shang-ten-piece-dictation-shadowing/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/laure-shang-ten-piece-dictation-shadowing) |
 | 2026-12-31 | AI 与英语 | AI 语音打分给 90 分，真人却听不懂？用 ASR 自查发音盲区的四步法 | [Markdown 笔记](./guides/2026-12-31-ai-speech-recognition-pronunciation-self-check/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/ai-speech-recognition-pronunciation-self-check) |
 | 2026-12-30 | 方法与理论 | 为什么学了十年英语仍开不了口？龙飞虎六个月框架的 5 条原则与 7 个动作 | [Markdown 笔记](./guides/2026-12-30-chris-lonsdale-six-month-language-framework/README.md) | [Shadowing.pro 全文](https://shadowing.pro/en/guides/chris-lonsdale-six-month-language-framework) |
